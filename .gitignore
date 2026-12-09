@@ -2,3 +2,5 @@ aarch64--glibc--stable-2024.05-1/
 *.o
 hello
 libmessage.so
+aarch64--glibc--stable-2024.05-1.tar.xz
+aarch64--glibc--stable-2024.05-1/
