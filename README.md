@@ -17,3 +17,6 @@ This repository is your starting point for the course's hands-on work. In here y
    then push both the branch and the tag.
 
 We evaluate your submission from that **tag**, so make sure it points at the commit with your work.
+
+# 01: Cross-Compiled C Application and Shared Library
+Wed Dec  9 07:47:28 PM CET 2026

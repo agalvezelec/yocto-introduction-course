@@ -1,0 +1,7 @@
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+    82: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+     8: 00000000000005d0    12 FUNC    GLOBAL DEFAULT   11 print_message
+    69: 00000000000005d0    12 FUNC    GLOBAL DEFAULT   11 print_message
+ 0x000000000000000f (RPATH)              Library rpath: [$ORIGIN]

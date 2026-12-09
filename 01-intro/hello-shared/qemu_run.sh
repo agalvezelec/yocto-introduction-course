@@ -1,0 +1,2 @@
+qemu-aarch64 -L aarch64--glibc--stable-2024.05-1/aarch64-buildroot-linux-gnu/sysroot hel
+lo
